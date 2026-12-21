@@ -1,6 +1,6 @@
 # Orfeo on GitHub: downloads and traffic
 
-**Last updated: 20. 12. 2026 at 11:28** Ljubljana time (CET) · updates daily from 07:00
+**Last updated: 21. 12. 2026 at 13:24** Ljubljana time (CET) · updates daily from 07:00
 
 [Ylong4004/Orfeo-zh-CN](https://github.com/Ylong4004/Orfeo-zh-CN) · ★ 0 stars · 0 forks · 0 watching
 
@@ -33,13 +33,13 @@ Highlighted numbers are the ones closest to real people: downloads of the app an
 
 | Day | Installer | Portable | App starts | Page views | Unique visitors | Clones |
 |---|---:|---:|---:|---:|---:|---:|
-| Mon 14 Dec | 0 | 0 | 0 | – | – | – |
 | Tue 15 Dec | 0 | 0 | 0 | – | – | – |
 | Wed 16 Dec | 0 | 0 | 0 | – | – | – |
 | Thu 17 Dec | 0 | 0 | 0 | – | – | – |
 | Fri 18 Dec | 0 | 0 | 0 | – | – | – |
 | Sat 19 Dec | 0 | 0 | 0 | – | – | – |
 | Sun 20 Dec | 0 | 4 | 0 | – | – | – |
+| Mon 21 Dec | 0 | 0 | 0 | – | – | – |
 
 Downloads per day start with the second day of tracking (they are the difference between two daily snapshots); views and clones go back 14 days before tracking started. Today's row is still growing.
 
@@ -47,6 +47,7 @@ Downloads per day start with the second day of tracking (they are the difference
 
 | Week (Mon) | Downloads | — installer | — portable | App starts | Page views |
 |---|---:|---:|---:|---:|---:|
+| 2026-12-21 | 0 | 0 | 0 | 0 | 0 |
 | 2026-12-14 | 4 | 0 | 4 | 0 | 0 |
 | 2026-12-07 | 0 | 0 | 0 | 0 | 0 |
 | 2026-11-30 | 0 | 0 | 0 | 0 | 0 |
